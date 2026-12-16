@@ -11,7 +11,7 @@
  */
 
 // Opsional: isi email Owner (pemilik sistem). Jika dikosongkan, Owner = pemilik file spreadsheet.
-const OWNER_EMAIL = '';
+const OWNER_EMAIL = '1U4BlU9Zz2B2OOEvHIGoUqUrfib72jqEbyYntTFuq970';
 
 // Batas aman jumlah baris Activity Log sebelum baris terlama dipangkas.
 const LOG_MAX_ROWS = 4000;
@@ -20,11 +20,11 @@ const LOG_TRIM_ROWS = 1500;
 // Batas karakter per sel Google Sheets adalah 50.000.
 const MAX_JSON = 49000;
 
-function doGet() {
-  return HtmlService.createHtmlOutputFromFile('index')
-    .setTitle('MEZA APPAREL — Sistem Operasional')
-    .addMetaTag('viewport', 'width=device-width, initial-scale=1, viewport-fit=cover')
-    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+function doGet(e) {
+ const html = HtmlService.createHtmlOutputFromFile('index')
+.setTitle('MEZA APPAREL')
+.setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+ return html;
 }
 
 /* ===================== Identitas ===================== */
